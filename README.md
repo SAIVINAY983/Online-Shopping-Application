@@ -39,3 +39,21 @@ The User Registration module allows new customers to create an account.
 
 ### Objective
 To allow customers to register and access the online shopping application securely.
+
+
+
+## Product Management Module
+
+The Product Management module allows administrators to manage products in the online shopping application.
+
+### Features
+1. Add New Products
+2. Update Product Details
+3. Delete Products
+4. View Product Listings
+5. Search Products
+6. Manage Product Categories
+7. Manage Product Prices and Stock
+
+### Objective
+To provide an efficient way to manage products and maintain accurate product information.
